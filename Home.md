@@ -4,8 +4,8 @@ Welcome to the CI CPLUS QGIS plugin wiki!
 
 [![QGIS.org](https://img.shields.io/badge/QGIS.org-published-green)](https://plugins.qgis.org/plugins/ci-cplus-plugin/)
 
-[![Documentation](https://github.com/kartoza/ci-cplus-plugin/actions/workflows/doc.yml/badge.svg)](https://github.com/kartoza/ci-cplus/actions/workflows/doc.yml)
+[![Documentation](https://img.shields.io/badge/Documentation-inactive-inactive)](https://github.com/kartoza/ci-cplus/actions/workflows/doc.yml)
 
-[![Tests](https://github.com/kartoza/ci-cplus-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/kartoza/ci-cplus-plugin/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/Tests-inactive-inactive)](https://github.com/kartoza/ci-cplus-plugin/actions/workflows/ci.yml)
 
 
