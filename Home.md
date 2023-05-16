@@ -14,3 +14,13 @@
 | Plugin version   | Minimum QGIS version | Maximum QGIS version |
 |-------------|----------|------|
 | 0.0.1   | 3.0          | 3.99 |
+
+### Documentation
+
+### Project
+
+#### Background
+
+#### How-to
+
+
